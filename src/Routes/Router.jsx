@@ -2,7 +2,7 @@ import { createBrowserRouter } from "react-router";
 import HomeLayout from "../Layouts/HomeLayout";
 import Home from "../Pages/Home";
 
-import Category from "../Pages/Category";
+import CategoryNews from "../Pages/CategoryNews";
 
 const router = createBrowserRouter([
   {
@@ -10,7 +10,7 @@ const router = createBrowserRouter([
     element: <HomeLayout></HomeLayout>,
     children: [
       { path: "/", Component: Home },
-      { path: "/category/:id", Component: Category },
+      { path: "/category/:id", Component: CategoryNews },
     ],
   },
   { path: "/auth", element: <h2>Auth Layout</h2> },
